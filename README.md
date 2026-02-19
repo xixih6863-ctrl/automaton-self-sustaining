@@ -105,7 +105,7 @@ automaton-self-sustaining/
 ├── automaton-research.md              # Automaton 项目研究
 ├── case-study-singularity.md        # Singularity 案例
 ├── case-study-singularity-deep-dive.md  # 技术架构
-└── implementation-guide.md           # 实现指南
+├── implementation-guide.md           # 实现指南
 ```
 
 ## 案例研究
@@ -128,7 +128,6 @@ automaton-self-sustaining/
 
 - [Conway-Research/automaton](https://github.com/Conway-Research/automaton)
 - [Metatransformer/singularity-engine](https://github.com/Metatransformer/singularity-engine)
-- [Singularity Engine Token Press Release](token-press-release.md)
 
 ## 许可证
 
